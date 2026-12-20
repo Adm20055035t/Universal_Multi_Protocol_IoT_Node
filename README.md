@@ -5,7 +5,7 @@
 - **Môn học:** Phát triển ứng dụng IoT
 - **Sinh viên thực hiện:** Ngô Anh Đức
 - **Giảng viên môn học:** Nguyễn Anh Tuấn
-- **Kho lưu trữ công khai (Public Repo):** 
+- **Kho lưu trữ công khai (Public Repo): https://github.com/Adm20055035t/Universal_Multi_Protocol_IoT_Node** 
 
 
 ## 2. Đặt bài toán và nhu cầu thực tế
